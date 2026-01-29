@@ -1,0 +1,35 @@
+h1 {
+    color: black;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 80px;
+    text-align: center;
+    text-transform: uppercase; /* gör rubriken till STORA BOKSTÄVER */
+    letter-spacing: 5px; /* lite extra mellanrum mellan bokstäver */
+    margin-top: 50px;
+    transition: color 0.3s ease; /* gör så färgen ändras mjukt */
+}
+
+h1:hover {
+    color: darkblue; /* ändrar färg när man håller musen över */
+}
+
+body {
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+}
+img {
+    width: 500px;   /* bestämmer bredd */
+    height: auto;   /* behåller proportioner */
+}
+.selfie {
+    width: 250px;           /* gör bilden lagom stor */
+    border-radius: 15px;    /* rundar hörnen */
+    border: 3px solid black;/* ram runt bilden */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.4); /* skugga bakom bilden */
+    transition: transform 0.3s ease;
+}
+
+.selfie:hover {
+    transform: scale(1.05); /* bilden blir lite större när man håller över */
+}

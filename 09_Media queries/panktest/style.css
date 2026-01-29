@@ -1,0 +1,61 @@
+@charset "UTF-8";
+
+
+body {
+    margin: 0;
+    background-color: orange;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: red;
+    color: white;
+    padding: 20px;
+    font-style: italic;
+}
+
+main {
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.bildtext {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.recept {
+    display: block; 
+}
+
+section {
+    background-color: orange;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+
+@media (min-width: 900px) {
+    .recept {
+        display: flex;     
+        gap: 20px;
+    }
+
+    .ingredienser,
+    .instruktioner {
+        flex: 1;
+    }
+}

@@ -1,0 +1,198 @@
+@charset "UTF-8";
+
+/* Reset */
+body, h1, h2, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 3px solid #b30000;
+}
+
+header h1 {
+    color: #b30000;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b30000;
+}
+
+/* Main */
+main {
+    padding: 40px;
+}
+
+.intro {
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #b30000;
+    margin-bottom: 10px;
+}
+
+/* Gallery */
+.gallery {
+    margin-top: 40px;
+}
+
+.gallery h2 {
+    color: #b30000;
+    margin-bottom: 15px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.images img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    border-top: 2px solid #b30000;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+@charset "UTF-8";
+
+/* Reset */
+body, h1, h2, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 3px solid #b30000;
+}
+
+header h1 {
+    color: #b30000;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b30000;
+}
+
+/* Main */
+main {
+    padding: 40px;
+}
+
+.intro {
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #b30000;
+    margin-bottom: 10px;
+}
+
+/* --- Här börjar bildsektionerna --- */
+
+/* Månen */
+.moon {
+    background-image: url("images/moonlanding.webp");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* Napoleon */
+.napoleon {
+    background-image: url("images/napoleon.webp");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* Pyramiderna */
+.pyramids {
+    background-image: url("images/pyramids.webp");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* Muhammad Ali */
+.ali {
+    background-image: url("images/ali.webp");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    border-top: 2px solid #b30000;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}

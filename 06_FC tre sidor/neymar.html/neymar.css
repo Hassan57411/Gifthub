@@ -1,0 +1,130 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #FC3;
+}
+
+header {
+    background:#FC3;
+    color: #FC3;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    color: green;
+    margin: 0 0 10px 0;
+    font-weight: normal;
+}
+
+header h3 {
+    margin: 0;
+    color: green;
+}
+
+nav {
+    background: green;
+    text-align: center;
+}
+
+nav a {
+    background: #FC3;
+    color: green;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-right: 2px solid #FC3;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+nav a:hover {
+    background: green;
+    color: white;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+article {
+    flex: 2;
+    background: green;
+    padding: 20px;
+    border-radius: 6px;
+    color: #FC3;
+}
+
+.art {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+aside {
+    flex: 1;
+    padding: 10px;
+}
+
+aside h2 {
+    margin-top: 0;
+}
+
+aside div {
+    padding: 110px 10px 10px 10px;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+
+aside div section {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+aside h5 {
+    margin: 0 0 5px 0;
+    font-size: 15px;
+}
+
+footer {
+    display: flex;
+    background: #FC3;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+footer section {
+    flex: 1;
+    color: white;
+    padding: 10px;
+}
+
+footer h4 {
+    color: #FC3;
+    margin: 0 0 10px 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+#neymar_goals {
+    background-image: url('images\ \(2\).webp');
+}
+
+#neymar_brazil {
+    background-image: url('images.webp');
+}
+

@@ -1,0 +1,67 @@
+@charset "UTF-8";
+
+body{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "a b c d e f"
+        "g h i j KLAR"
+        ;
+    }
+
+#a{
+    grid-area:a;
+    background: url(Images/a.jpg);
+    background-size:cover;
+}
+#b{
+    grid-area:b;
+    background:url(Images/b.webp);
+    background-size:cover;
+}
+#c{
+    grid-area:c;
+    background:url(Images/c.jpg);
+    background-size:cover;
+}
+#d{
+    grid-area:d;
+    background:url(Images/d.jpg);
+    background-size:cover;
+}
+#e{
+    grid-area:e;
+    background:url(Images/e.jpg);
+    background-size:cover;
+}
+#f{
+    grid-area:f;
+    background:url(Images/f.jpg);
+    background-size:cover;
+}
+#g{
+    grid-area:g;
+    background:url(Images/g.webp);
+    background-size:cover;
+}
+#h{
+    grid-area:h;
+    background:url(Images/h.jpg);
+    background-size:cover;
+}
+#i{
+    grid-area:i;
+    background:url(Images/i.jpg);
+    background-size:cover;
+}
+#j{
+    grid-area:j;
+    background:url(Images/j.jpg);
+    background-size:cover;
+}
+#KLAR{
+    grid-area:KLAR;
+    background:url(Images/KLAR.png);
+    background-size:cover;
+}

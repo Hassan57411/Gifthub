@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+body{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "heat heat usual usual"
+        "inside rififi rififi bank"
+    ;
+}
+
+#heat{
+    grid-area: heat;
+    background: url(imgaes/heat.jpg);
+    background-size: cover;
+}
+#bankjob{
+    grid-area: bankjob;
+    background: url(imgaes/bankjob/.jpg);
+    background-size: cover;
+}
+#insideman{
+    grid-area: insideman;
+    background: url(imgaes/insideman/.jpg);
+    background-size: cover;
+}
+#usualsuspects{
+    grid-area: usualsuspects;
+    background: url(imgaes/usualsuspects.jpg);
+    background-size: cover;
+}
+#rififi{
+    grid-area: rififi;
+    background: url(imgaes/rififi.jpg);
+    background-size: cover;
+}
+#KLAR{
+    grid-area: Klar;
+    background: url(imgaes/KLAR.jpg);
+    background-size: cover;
+}

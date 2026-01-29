@@ -1,0 +1,129 @@
+@charset "UTF-8";
+
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #FC3;
+}
+
+header {
+    background:cyan;
+    color: #FC3;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    color: #FC3;
+    margin: 0 0 10px 0;
+    font-weight: normal;
+}
+
+header h3 {
+    margin: 0;
+    color: #FC3;
+}
+
+nav {
+    background: cyan;
+    text-align: center;
+}
+
+nav a {
+    background:cyan;
+    color: #FC3;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-right: 2px solid #FC3;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+nav a:hover {
+    background:cyan;
+    color:#FC3;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+article {
+    flex: 2;
+    background: cyan;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.art {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+/* ----- ASIDE ----- */
+aside {
+    flex: 1;
+    padding: 10px;
+}
+
+aside h2 {
+    margin-top: 0;
+}
+
+aside div {
+    padding: 110px 10px 10px 10px;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+
+aside div section {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+aside h5 {
+    margin: 0 0 5px 0;
+    font-size: 15px;
+}
+
+footer {
+    display: flex;
+    background: white;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+footer section {
+    flex: 1;
+    color: white;
+    padding: 10px;
+}
+
+footer h4 {
+    color: #FC3;
+    margin: 0 0 10px 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+#messi_barca {
+    background-image:url(images\ \(1\).webp)
+}
+
+#messi_wc {
+    background-image: url('images.webp');
+}

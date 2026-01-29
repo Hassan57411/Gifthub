@@ -1,0 +1,112 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f2f2f2;
+}
+
+header {
+    background: red;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+nav {
+    background: darkred;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-right: 2px solid white;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+nav a:hover {
+    background: white;
+    color: darkred;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+article {
+    flex: 2;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.art {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+aside {
+    flex: 1;
+    padding: 10px;
+}
+
+.achievements {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.achievement {
+    background: darkred;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+footer {
+    display: flex;
+    background: darkred;
+    color: white;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
